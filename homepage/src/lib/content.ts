@@ -30,7 +30,7 @@ export type Copy = {
     skills: { title: string; groups: SkillGroup[] };
     internships: { title: string; items: Internship[] };
     certificates: { title: string; items: string[] };
-    mbti: { title: string; type: string };
+    mbti: { title: string; mix: { type: string; percent: number }[]; timeLabel: (percent: number) => string };
     interests: { title: string; items: string[] };
   };
   footer: string;
@@ -136,7 +136,13 @@ export const copy: Record<Lang, Copy> = {
       },
       mbti: {
         title: "MBTI",
-        type: "ENTJ",
+        mix: [
+          { type: "ENTJ", percent: 60 },
+          { type: "ENTP", percent: 20 },
+          { type: "INTJ", percent: 15 },
+          { type: "INTP", percent: 5 },
+        ],
+        timeLabel: (percent) => `${percent}% 的时间`,
       },
       interests: {
         title: "兴趣爱好",
@@ -259,7 +265,13 @@ export const copy: Record<Lang, Copy> = {
       },
       mbti: {
         title: "MBTI",
-        type: "ENTJ",
+        mix: [
+          { type: "ENTJ", percent: 60 },
+          { type: "ENTP", percent: 20 },
+          { type: "INTJ", percent: 15 },
+          { type: "INTP", percent: 5 },
+        ],
+        timeLabel: (percent) => `${percent}% of the time`,
       },
       interests: {
         title: "Interests",

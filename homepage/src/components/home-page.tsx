@@ -49,15 +49,15 @@ export function HomePage() {
       </header>
 
       <main className="mx-auto flex max-w-5xl flex-col gap-10 px-4 py-8 sm:px-6 sm:py-12">
-        <section className="grid gap-8 md:grid-cols-[220px_1fr] md:items-start">
-          <div className="mx-auto w-44 md:w-full">
+        <section className="grid grid-cols-1 gap-6 md:grid-cols-[160px_1fr] md:items-stretch md:gap-8">
+          <div className="relative mx-auto aspect-[3/4] w-36 overflow-hidden rounded-2xl shadow-md ring-1 ring-foreground/10 md:mx-0 md:aspect-auto md:h-full md:min-h-0 md:w-full">
             <Image
               src="/portrait.png"
               alt={t.name}
-              width={640}
-              height={860}
+              fill
+              sizes="160px"
               priority
-              className="aspect-[3/4] w-full rounded-2xl object-cover object-top shadow-md ring-1 ring-foreground/10"
+              className="object-cover object-top"
             />
           </div>
 
@@ -165,10 +165,23 @@ export function HomePage() {
               <CardHeader>
                 <CardTitle>{t.cards.mbti.title}</CardTitle>
               </CardHeader>
-              <CardContent>
-                <p className="font-heading text-3xl font-semibold tracking-[0.2em]">
-                  {t.cards.mbti.type}
-                </p>
+              <CardContent className="space-y-3">
+                {t.cards.mbti.mix.map((item) => (
+                  <div key={item.type} className="space-y-1">
+                    <div className="flex items-baseline justify-between gap-3 text-sm">
+                      <span className="font-medium">{item.type}</span>
+                      <span className="text-muted-foreground">
+                        {t.cards.mbti.timeLabel(item.percent)}
+                      </span>
+                    </div>
+                    <div className="h-1.5 overflow-hidden rounded-full bg-muted">
+                      <div
+                        className="h-full rounded-full bg-foreground/80"
+                        style={{ width: `${item.percent}%` }}
+                      />
+                    </div>
+                  </div>
+                ))}
               </CardContent>
             </Card>
           </div>
