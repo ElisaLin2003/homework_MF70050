@@ -6,5 +6,4 @@
 | 学生姓名 | 林佳旻 |
 | 学号 | 26210680422 |
 | 专业 | 数字经济 |
-| 仓库地址 | https://cnb.cool/elisa_lin/homework_MF70050 |
 
