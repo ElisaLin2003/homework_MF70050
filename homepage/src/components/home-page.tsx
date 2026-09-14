@@ -49,15 +49,15 @@ export function HomePage() {
       </header>
 
       <main className="mx-auto flex max-w-5xl flex-col gap-10 px-4 py-8 sm:px-6 sm:py-12">
-        <section className="flex flex-col items-center gap-5 sm:flex-row sm:items-start sm:gap-6">
-          <div className="w-24 shrink-0 sm:w-28">
+        <section className="grid gap-8 md:grid-cols-[220px_1fr] md:items-start">
+          <div className="mx-auto w-44 md:w-full">
             <Image
               src="/portrait.png"
               alt={t.name}
-              width={168}
-              height={224}
+              width={640}
+              height={860}
               priority
-              className="aspect-[3/4] w-full rounded-lg object-cover object-top ring-1 ring-foreground/10"
+              className="aspect-[3/4] w-full rounded-2xl object-cover object-top shadow-md ring-1 ring-foreground/10"
             />
           </div>
 
@@ -104,7 +104,7 @@ export function HomePage() {
 
         <section>
           <h2 className="mb-3 text-lg font-semibold">{t.bioTitle}</h2>
-          <div className="max-w-3xl space-y-4 leading-7 text-pretty">
+          <div className="max-w-3xl space-y-4 leading-7">
             {t.bio.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
@@ -147,18 +147,31 @@ export function HomePage() {
             </CardContent>
           </Card>
 
-          <Card>
-            <CardHeader>
-              <CardTitle>{t.cards.certificates.title}</CardTitle>
-            </CardHeader>
-            <CardContent className="flex flex-wrap gap-2">
-              {t.cards.certificates.items.map((item) => (
-                <Badge key={item} variant="secondary">
-                  {item}
-                </Badge>
-              ))}
-            </CardContent>
-          </Card>
+          <div className="flex flex-col gap-4">
+            <Card>
+              <CardHeader>
+                <CardTitle>{t.cards.certificates.title}</CardTitle>
+              </CardHeader>
+              <CardContent className="flex flex-wrap gap-2">
+                {t.cards.certificates.items.map((item) => (
+                  <Badge key={item} variant="secondary">
+                    {item}
+                  </Badge>
+                ))}
+              </CardContent>
+            </Card>
+
+            <Card className="flex-1">
+              <CardHeader>
+                <CardTitle>{t.cards.mbti.title}</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="font-heading text-3xl font-semibold tracking-[0.2em]">
+                  {t.cards.mbti.type}
+                </p>
+              </CardContent>
+            </Card>
+          </div>
 
           <Card className="sm:col-span-2">
             <CardHeader>

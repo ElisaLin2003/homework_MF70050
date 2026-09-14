@@ -30,6 +30,7 @@ export type Copy = {
     skills: { title: string; groups: SkillGroup[] };
     internships: { title: string; items: Internship[] };
     certificates: { title: string; items: string[] };
+    mbti: { title: string; type: string };
     interests: { title: string; items: string[] };
   };
   footer: string;
@@ -133,6 +134,10 @@ export const copy: Record<Lang, Copy> = {
         title: "证书",
         items: ["英语四级 / 六级", "上海中级口译", "钢琴十级", "长笛八级"],
       },
+      mbti: {
+        title: "MBTI",
+        type: "ENTJ",
+      },
       interests: {
         title: "兴趣爱好",
         items: ["钢琴", "长笛", "逛街", "化妆", "明日方舟"],
@@ -157,13 +162,14 @@ export const copy: Record<Lang, Copy> = {
       },
       {
         school:
-          "Master’s in Digital Economy, School of Economics, Fudan University",
+          "Master's in Digital Economy, School of Economics, Fudan University",
         period: "2026.09 – 2028.06",
       },
     ],
     bioTitle: "About",
     bio: [
-      "Jiamin Lin, B.A. in Economics (Class of 2022) and Master's Student in Digital Economy (Class of 2026), Fudan University. Currently alive — a fact worth celebrating — and intends to keep it that way.",
+      "Jiamin Lin, B.A. in Economics (Class of 2022) and Master's Student in Digital Economy (Class of 2026), Fudan\u00A0University.",
+      "Currently alive — a fact worth celebrating — and intends to keep it that way.",
     ],
     cards: {
       courses: {
@@ -250,6 +256,10 @@ export const copy: Record<Lang, Copy> = {
           "Piano Grade 10",
           "Flute Grade 8",
         ],
+      },
+      mbti: {
+        title: "MBTI",
+        type: "ENTJ",
       },
       interests: {
         title: "Interests",
