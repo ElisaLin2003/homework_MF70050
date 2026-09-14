@@ -49,15 +49,15 @@ export function HomePage() {
       </header>
 
       <main className="mx-auto flex max-w-5xl flex-col gap-10 px-4 py-8 sm:px-6 sm:py-12">
-        <section className="grid gap-8 md:grid-cols-[220px_1fr] md:items-start">
-          <div className="mx-auto w-44 md:w-full">
+        <section className="flex flex-col items-center gap-5 sm:flex-row sm:items-start sm:gap-6">
+          <div className="w-24 shrink-0 sm:w-28">
             <Image
               src="/portrait.png"
               alt={t.name}
-              width={640}
-              height={860}
+              width={168}
+              height={224}
               priority
-              className="aspect-[3/4] w-full rounded-2xl object-cover object-top shadow-md ring-1 ring-foreground/10"
+              className="aspect-[3/4] w-full rounded-lg object-cover object-top ring-1 ring-foreground/10"
             />
           </div>
 
