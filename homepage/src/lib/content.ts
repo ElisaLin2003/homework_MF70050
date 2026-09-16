@@ -86,7 +86,7 @@ export const copy: Record<Lang, Copy> = {
           },
           {
             label: "工具",
-            items: ["Cursor", "Claude Code", "Vibe Coding"],
+            items: ["Vibe Coding"],
           },
           {
             label: "方法",
@@ -201,7 +201,7 @@ export const copy: Record<Lang, Copy> = {
           },
           {
             label: "Tools",
-            items: ["Cursor", "Claude Code", "Vibe Coding"],
+            items: ["Vibe Coding"],
           },
           {
             label: "Methods",
