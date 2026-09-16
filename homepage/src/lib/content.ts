@@ -99,32 +99,32 @@ export const copy: Record<Lang, Copy> = {
         items: [
           {
             period: "2026.08 – 至今",
-            org: "衍盛私募证券投资基金",
+            org: "xx私募证券投资基金",
             role: "量化研究",
             summary: "中高频期货CTA因子挖掘与多因子组合",
           },
           {
             period: "2025.10 – 2026.07",
-            org: "积优私募基金",
+            org: "xx私募基金",
             role: "量化研究",
             summary:
               "端到端机器学习因子挖掘流程构建；跨品种套利策略设计",
           },
           {
             period: "2025.06 – 2025.09",
-            org: "德勤管理咨询",
+            org: "xx管理咨询",
             role: "数智工程",
-            summary: "阿斯利康支付系统升级需求调研与流程设计",
+            summary: "xx支付系统升级需求调研与流程设计",
           },
           {
             period: "2024.07 – 2024.11",
-            org: "奇瑞捷豹路虎",
+            org: "xx汽车",
             role: "数据分析（IMSS）",
             summary: "设计与实现多数据源自动清洗、计算与报表生成程序",
           },
           {
             period: "2024.04 – 2024.07",
-            org: "中信证券研究部",
+            org: "xx证券研究部",
             role: "新材料组",
             summary: "独立撰写科创板公司深度报告",
           },
@@ -219,35 +219,35 @@ export const copy: Record<Lang, Copy> = {
         items: [
           {
             period: "Aug 2026 – Present",
-            org: "Derivatives China",
+            org: "xx Private Securities Investment Fund",
             role: "Quantitative Research",
             summary:
               "Mid-to-high frequency futures CTA factor mining and multi-factor combination",
           },
           {
             period: "Oct 2025 – Jul 2026",
-            org: "Jiyou Private Fund",
+            org: "xx Private Fund",
             role: "Quantitative Research",
             summary:
               "End-to-end machine learning factor mining pipeline; cross-product arbitrage strategy design",
           },
           {
             period: "Jun 2025 – Sep 2025",
-            org: "Deloitte",
+            org: "xx Management Consulting",
             role: "Digital Engineering",
             summary:
-              "AstraZeneca payment system upgrade: requirements research and process design",
+              "xx payment system upgrade: requirements research and process design",
           },
           {
             period: "Jul 2024 – Nov 2024",
-            org: "Chery Jaguar Land Rover",
+            org: "xx Automotive",
             role: "Data Analytics (IMSS)",
             summary:
               "Designed and implemented automated cleaning, computation, and reporting across multiple data sources",
           },
           {
             period: "Apr 2024 – Jul 2024",
-            org: "CITIC Securities Research Department",
+            org: "xx Securities Research Department",
             role: "Advanced Materials",
             summary:
               "Independent in-depth research reports on STAR Market companies",
