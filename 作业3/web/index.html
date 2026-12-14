@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>白酒行业 · 半年报问答</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <div class="logo">
+          <svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true">
+            <rect width="36" height="36" rx="9" fill="#11685e" />
+            <path fill="#eaf8ed" d="M7 10l10 4v15L7 25zm13 4 9-4v15l-9 4z" />
+            <path
+              d="M11 7l7 3 7-3"
+              fill="none"
+              stroke="#d6b774"
+              stroke-width="2.4"
+            />
+          </svg>
+          财报研读室
+        </div>
+        <nav>
+          <button data-page="qa" class="on">财报问答</button
+          ><button data-page="docs">报告目录</button
+          ><button data-page="eval">评测记录</button>
+        </nav>
+        <div class="online"><i></i> 本地索引已就绪</div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="qa">
+        <div class="title">
+          <h1>白酒行业半年报问答</h1>
+          <span class="date">2025 H1</span>
+          <div id="stats"></div>
+        </div>
+        <form id="form">
+          <svg viewBox="0 0 24 24">
+            <circle cx="10" cy="10" r="7" />
+            <path d="m15.5 15.5 6 6" />
+          </svg>
+          <input
+            type="text"
+            id="q"
+            aria-label="输入财报问题"
+            maxlength="180"
+            placeholder="输入公司简称、财务指标或经营问题"
+            required
+          />
+          <button class="ask" type="submit">
+            提问
+            <svg viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" /></svg>
+          </button>
+        </form>
+        <div id="examples"></div>
+        <div id="res" aria-live="polite"></div>
+      </section>
+      <section hidden id="docs">
+        <div class="title">
+          <h1>报告目录</h1>
+          <span class="date">2025 H1</span>
+        </div>
+        <p>
+          全部为巨潮资讯披露的半年报全文。页码按 PDF 文件顺序，从第 1 页算起。
+        </p>
+        <div id="catalog"></div>
+      </section>
+      <section hidden id="eval">
+        <div class="title">
+          <h1>逐题评测</h1>
+          <span class="date">10 道样例</span>
+        </div>
+        <p>
+          点击问题可重新提问。数值和要点须与原页相符，全景题还须核对全部样本。未作答按未通过计。
+        </p>
+        <div id="tests"></div>
+      </section>
+      <footer>
+        <span>资料来源　巨潮资讯 · 2025 年半年度报告全文</span
+        ><span>BGE-small-zh v1.5　 +　 BM25　 /　 本地检索与抽取</span>
+      </footer>
+    </main>
+    <script src="/main.js"></script>
+  </body>
+</html>
