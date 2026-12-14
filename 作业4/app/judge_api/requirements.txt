@@ -1,0 +1,7 @@
+numpy==2.3.5
+scipy==1.16.3
+scikit-learn==1.8.0
+uvicorn==0.56.0
+torch==2.11.0
+tokenizers==0.21.4
+safetensors==0.6.2

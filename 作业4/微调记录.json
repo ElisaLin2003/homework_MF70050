@@ -1,0 +1,47 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "target": "model.layers.23.mlp.down_proj",
+  "rank": 8,
+  "alpha": 16,
+  "trainable": 46080,
+  "frozen_embedding": true,
+  "epochs": 9,
+  "samples": 3520,
+  "prompt_count": 1529,
+  "weight": 0.2,
+  "seed": 70050,
+  "validation": {
+    "complete": 352,
+    "cause": 351,
+    "base_qwen": 66,
+    "tuned_qwen": 256,
+    "retrieval": 272,
+    "combined": 271,
+    "changed": 7,
+    "law_f1": 0.53663,
+    "size": 352
+  },
+  "validation_training_loss": [
+    0.91192,
+    0.85214,
+    0.83221,
+    0.81481,
+    0.78437,
+    0.77069,
+    0.76484,
+    0.75554,
+    0.74729
+  ],
+  "final_training_loss": [
+    0.92658,
+    0.84584,
+    0.81902,
+    0.79242,
+    0.7762,
+    0.75561,
+    0.75023,
+    0.7434,
+    0.73281
+  ]
+}
